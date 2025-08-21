@@ -29,13 +29,13 @@ function App() {
       <h1>Time-Box</h1>
       {hours.map((hour) => (
         <div key={hour} className="time-block">
-          {/* 👇 use formatted time */}
+          {}
           <span>{formatHour(hour)}</span>
           <textarea
             value={tasks[hour] || ""}
             onChange={(e) => handleChange(hour, e.target.value)}
             placeholder="Add task..."
-            rows={1} // start small
+            rows={1} 
             className="task-box"
           />
         </div>

@@ -11,3 +11,5 @@ This project demonstrates setting up a React app with Vite, configuring SASS for
    npm create vite@latest my-app -- --template react
    cd my-app
    npm install
+   npm install sass --save-dev
+## what needs to be wired up 
